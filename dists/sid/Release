@@ -1,49 +1,49 @@
 Origin: TheJayMann
 Suite: unstable
 Codename: sid
-Date: Sat, 02 May 2026 02:39:47 UTC
+Date: Sat, 28 Nov 2026 15:45:36 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Repository for TheJayMann
 MD5Sum:
- a488fdb2a554a62a1cb8a474d828a3d5 32839 main/binary-amd64/Packages
- 723df7c78e2c8b44d3943ac338bafc62 9740 main/binary-amd64/Packages.gz
+ 95fb120dab00b6ff7212fd987c1a2835 34476 main/binary-amd64/Packages
+ 4cb9feb2c4de77d29714572406699507 10217 main/binary-amd64/Packages.gz
  d234f52f2c20d0d7c237965c5cc584c6 112 main/binary-amd64/Release
- 0eca5a54291c16542220b148007b34db 32842 main/binary-arm64/Packages
- 310bea54be4e3bf9af92eb10e7944fc7 9763 main/binary-arm64/Packages.gz
+ 430125ac41ddf70b4e8589c898504a1d 33672 main/binary-arm64/Packages
+ d49280d13ce5345f5f41444c953160e1 10077 main/binary-arm64/Packages.gz
  f4b01284b02a1a355f52a01826de2d0e 112 main/binary-arm64/Release
- 824569772099ddfc945837230558a378 6927 main/source/Sources
- 0056d90db8dc5fb12604472d3e948bbd 2494 main/source/Sources.gz
+ e70a001c724809d57594576c3969dad2 8661 main/source/Sources
+ d98a16e240926da0a3da87980813ce96 2958 main/source/Sources.gz
  dcd28870eb4e5d549862dec87769dc1b 113 main/source/Release
- 15ef47f6bbbb113c2cee534d7524f87f 388168 main/Contents-amd64
- 649a9505c518f9fffb2d13c5477e7c72 25459 main/Contents-amd64.gz
- 286f9baa3d71a232a5850d68bebe300a 388242 main/Contents-arm64
- bc31493c7c053c90d26f7c03010f28a6 25448 main/Contents-arm64.gz
+ 4d3eb1fdc012a7795626b9c8ab9a015e 388728 main/Contents-amd64
+ 37d47de1b58c2023d27fd152b03e7399 25568 main/Contents-amd64.gz
+ 4ca1bc6fe70ca2a4bc8634e365dc000f 388503 main/Contents-arm64
+ ac46dde600c401afa46a414a6ff98ab8 25507 main/Contents-arm64.gz
 SHA1:
- 3945aed4e6ac7e2300835aefb6538f68dedb0c1e 32839 main/binary-amd64/Packages
- 8841f387ad5723eb928f90ba6109c03d5d70a5a7 9740 main/binary-amd64/Packages.gz
+ 65a73e1b2345d02bdd71784b309ce6854b484644 34476 main/binary-amd64/Packages
+ cfebe78f610cc95e811eb6e5d7873236c00dd951 10217 main/binary-amd64/Packages.gz
  4268283866ff26172d763d64b8decd8d13a2ceaf 112 main/binary-amd64/Release
- fa4830b4acd4f6dfa5e31cd356f4efa5d699c079 32842 main/binary-arm64/Packages
- d65582fa9ce21e586e47158a3dc58b792dcd343e 9763 main/binary-arm64/Packages.gz
+ 62c1dab02929aaa7d6405f527d942ef6ac3ea8f7 33672 main/binary-arm64/Packages
+ ec55c027a72c41daace289f421482d1da0d83720 10077 main/binary-arm64/Packages.gz
  472c941a9eeb7279cc4f83f47eb5a0aabd79f1f7 112 main/binary-arm64/Release
- b1619f81445cc2d9e73c4dfc378f4cfede6a6faf 6927 main/source/Sources
- bc2fa5857f87255c6f0ce64ce527191315abde05 2494 main/source/Sources.gz
+ 98bc5c2317c0e8ca4422d4fffc43174d84ae2917 8661 main/source/Sources
+ 9b9bb3ebcf1b9f92936769494edafa85d96d55f8 2958 main/source/Sources.gz
  b04ffc770411a614ca082a5d4a63bc59dfd62c15 113 main/source/Release
- f3fc1f3889bfa08e4e11228a944838afc6276b57 388168 main/Contents-amd64
- 52c5bddece372843d364e7d7dfa00dc69cc60170 25459 main/Contents-amd64.gz
- e90afd148a1445e2aed828fd1a502b40eadc1893 388242 main/Contents-arm64
- e30dfd9fca71a689a667ec76a9e010b1a3d3ff89 25448 main/Contents-arm64.gz
+ 776266d58fe6c4d8fe51b2a27e69867109188da6 388728 main/Contents-amd64
+ f204100fbaec24aeb9c30becb42f0384c9010dda 25568 main/Contents-amd64.gz
+ 7dcbe145e1973d2e501a47f8b872bbb74fa64b5c 388503 main/Contents-arm64
+ a5604380c1672796cd7277de920fe59123b30642 25507 main/Contents-arm64.gz
 SHA256:
- bee369bd0ea7a5d441433ce670feb39adeaa2408a685b61b27f1359fa239e106 32839 main/binary-amd64/Packages
- 0a06e53ab475b7ea0b4fdf829df976c0e3c391683fffc6418b3392aacebbe467 9740 main/binary-amd64/Packages.gz
+ d25157e1a466121d4a542b2400e99f76fb417f61a5c8aee265811d0bac1413d9 34476 main/binary-amd64/Packages
+ c80697afb1c9f9ded77a80a1adb3363519dd3d38a163d35f4a845df78fc4ec16 10217 main/binary-amd64/Packages.gz
  f9a29bce5cedd7fb7b412cd44d1fa2224f5140e237ee13af6f9576c3d709865b 112 main/binary-amd64/Release
- ca564e7aee363a92329dd22bf3113a54558e93349bdf649cc081cbbe11c7990c 32842 main/binary-arm64/Packages
- 1f6a72d75eac7d982e26b02e3f214addb86752a5397c3baa54c2ef44568af755 9763 main/binary-arm64/Packages.gz
+ 702c7a635ca507cda0bd7345d6a20b18941391b0dc1dbfd2e85a7d7bfa063435 33672 main/binary-arm64/Packages
+ f7401c3c13ee993659089331a59ff9ec4f4d882e7df6fc12bb8b4b28b5e012ca 10077 main/binary-arm64/Packages.gz
  174a6b8bd60c5be90c85907163db1fb7593138d31dfddfc099e75958df82e4fe 112 main/binary-arm64/Release
- 259ba0a05fcc404218dd66536db786fceaefec87333e0e2a4056e02bffcfd3aa 6927 main/source/Sources
- 7f7fd954a40a441cdeb391ac0944ac12f2300782f24e87cd173cec656670a5d8 2494 main/source/Sources.gz
+ 9a776c7fc8967351db99e4d63884e356ce96d3875bd72521d308c336497a8f38 8661 main/source/Sources
+ 688af24d25b45b7fc99cd0e2f830800468f4eb96dad5f83f7fc694c8c6d2514c 2958 main/source/Sources.gz
  9590e10a7591d4dcb823c6e4b870540ceaf50a72c6dfd204c2d9f6874a84359a 113 main/source/Release
- 8ab15716cb20a3fbd86c800a97aab4b6bda57d36b819824fa87a5cb80fb2bf92 388168 main/Contents-amd64
- 998efb9b847954aa9d7c7c5a273cdd9e629b08fb630b39b8ab552c6ca60ee2a1 25459 main/Contents-amd64.gz
- 3e2d64661540cd4fbe2188342f7abe070003e36d0a47443e64d33d128026f57f 388242 main/Contents-arm64
- 5fb06242318b763d4b1902c7b6f6c0d4bfae1a31d2741bac24150614502e638d 25448 main/Contents-arm64.gz
+ d8fbf972115cb54fad9dbfe05d8f7cc3047f2360cb82f1371d7bada7ea8cd9f4 388728 main/Contents-amd64
+ 6576fb52643228186a04f541d4974ddd9efb3a1c92f2da2943df58a0d142ee51 25568 main/Contents-amd64.gz
+ 45eb2c6b23cacdd9123addfa6112dd5b1230e9dffaf93acd29d3bd1974834c88 388503 main/Contents-arm64
+ 4cffc2a6d51d586e11fee5f220e9f3fd754a685287948edd640c0dd70c210727 25507 main/Contents-arm64.gz

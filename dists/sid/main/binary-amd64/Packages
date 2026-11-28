@@ -314,6 +314,50 @@ MD5sum: fde0344505c3e2a1cb789c3f14383eae
 Description: debug symbols for bluez-test-tools
 Build-Ids: 13a59e927e869f550cc50cadb210d33a001c3572 1f6ca43aa415fdb0d7db9742874d92c16e0d128a 45dcbb4efc63f41af7be4adc1f3eb0ad712450c9 4b9f3a64ca962b9c7a9e64864a3a024112b31a9a 536778be7861c0f3dd8ffe898b200e278f742953 604103b485f8a74f1da06f49b5aec9400e45f92f 7f627c4798c691bb3cb807de1bd23d5e1389dddf a9ab57572129e4a4b1a537b799c1520da7cd0222 b00839b07d51b86cdcbeb278c6556aae8a95361f b4541593da49b2319401be49ae37afadc5b2296b b75d8b41d5a435c8b81175124db4d3e0cdc3f0ec c4019e41a89964e82da2c15c71ea5c66c1265fde cd02608c7b47708ce8d2dc6ebfc3e6bae1a84bab d36a7fbad5340f602891742dc43e8a607b1551da d7a9a9d63a8bd570496b086617cd729277cdaf9c d7fb28ef534548650a5377e14667ee92db776564 fea45f1b0670edbeb22d988a09838fe462151e5b
 
+Package: brightness-udev
+Source: brightnessctl
+Version: 0.5.1+git20241215.e70bc55-1+salsaci+20260725+2
+Architecture: all
+Maintainer: nicoo <nicoo@debian.org>
+Installed-Size: 15
+Multi-Arch: foreign
+Homepage: https://github.com/Hummer12007/brightnessctl
+Priority: optional
+Section: misc
+Filename: pool/main/b/brightnessctl/brightness-udev_0.5.1+git20241215.e70bc55-1+salsaci+20260725+2_all.deb
+Size: 3664
+SHA256: ba89b4c5c763bd26a4f75313aa6fd9791e40a8753952d57ed6d5906d293f0aa9
+SHA1: 366304665107325f672d6ec3c0c83a848778f9f0
+MD5sum: 8c0dfaa9276a410402afaa581269f79c
+Description: Control backlight brightness - udev rules
+ brightnessctl is a small utility to control the brightness
+ of a screen's backlight.
+ .
+ This package contains udev rules allowing unprivileged users
+ to set the brightness without resorting to a suid binary.
+
+Package: brightnessctl
+Version: 0.5.1+git20241215.e70bc55-1+salsaci+20260725+2
+Architecture: amd64
+Maintainer: nicoo <nicoo@debian.org>
+Installed-Size: 45
+Depends: libc6 (>= 2.34), libsystemd0 (>= 221)
+Recommends: brightness-udev
+Multi-Arch: allowed
+Homepage: https://github.com/Hummer12007/brightnessctl
+Priority: optional
+Section: misc
+Filename: pool/main/b/brightnessctl/brightnessctl_0.5.1+git20241215.e70bc55-1+salsaci+20260725+2_amd64.deb
+Size: 13052
+SHA256: 9d9c51102702eda2754e3a8766425c9fc2eb35a81822cd4032cf83e46f4ad0fd
+SHA1: 8cc4418219894acf165fef516acb640e4f0d1857
+MD5sum: e886d9d4465a9e23195a9ad5c137a021
+Description: Control backlight brightness
+ brightnessctl is a small utility to control the brightness
+ of a screen's backlight.
+ .
+ This package contains the brightnessctl utility itself.
+
 Package: libbluetooth-dev
 Source: bluez
 Version: 5.85-4
