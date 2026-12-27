@@ -1,0 +1,10 @@
+Origin: TheJayMann
+Suite: unstable
+Codename: sid
+Architectures: amd64 arm64 source
+Components: main
+Description: Repository for TheJayMann
+SignWith: TheJayMann
+Contents: 
+Log:
+ --type=dsc changelogs
